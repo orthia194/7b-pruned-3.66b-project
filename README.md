@@ -1,4 +1,4 @@
-# 7b-pruned-3.66b-project
+# 7b-pruned-project
 
 # 📉 Qwen2.5-7B 구조적 프루닝 및 다단계 지식 증류를 통한 3.66B 한국어 경량 모델 구축 (중간 점검 리포트)
 
