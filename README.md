@@ -2,8 +2,6 @@
 
 # 📉 Qwen2.5-7B 구조적 프루닝 및 다단계 지식 증류를 통한 3.66B 한국어 경량 모델 구축 (중간 점검 리포트)
 
-> **프로젝트 목표**: `Qwen2.5-7B-Instruct` (7.62B) 모델을 **Structured Pruning + Multi-Stage Knowledge Distillation + AWQ 4-bit 양자화**를 통해 **로컬 8GB VRAM 환경**에서 구동 가능한 `3~4B` 한국어 특화 모델(판사 비교 · 멀티턴 문맥 · RAG 독해)로 경량화하고, 동일 체급 오픈 모델(`Qwen2.5-3B`, `Qwen3-4B`, `Phi-4-mini` 등)과 정량·정성 비교 수행
-
 ---
 
 ## 1. 프로젝트 배경 및 환경
